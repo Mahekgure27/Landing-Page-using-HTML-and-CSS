@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: #927880;
+    display: flex; 
+}
+#part1{
+    height: 100%;
+    width: 33%;
+}
+#part2{
+    height: 100%;
+    width: 60%;
+    background-color: rgb(255, 213, 0);
+    /* background-image: url(9e62245?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D); */
+    background-image: url(https://plus.unsplash.com/premium_photo-1669704098776-1408db9ea894?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+}
+#part3{
+    height: 100%;
+    width: 10%;
+}
+#overlay{
+    height: 100%;
+    width: 100%;
+    background-color: rgba(46, 44, 40, 0.5);
+}
+#text-div{
+    height: 300px;
+    position: absolute;
+    width: 400px;
+    left: 5%;
+    top: 60%;
+    transform: translate(0,-50%);
+}
+#text-div h1{
+    font-size: 80px;
+    font-family: monument;
+    font-weight: 800;
+    letter-spacing: 7px;
+    line-height: 78px;
+    color: #fff;
+}
+#small-img-div{
+    height: 400px;
+    width: 300px;
+    background-image: url(https://plus.unsplash.com/premium_photo-1669704098877-f1d005bb1365?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translate(0,-50%);
+}
+#overlay-in{
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.218);
+}
+#vertical-text{
+    position: absolute;
+    transform: rotate(90deg); 
+    left: 70%;
+    top: 38%;
+    display: flex;
+    gap: 2%;
+}
+#vertical-text h1{
+    font-size: 50px;
+    letter-spacing: 8px;
+    line-height: 55px;
+    font-weight: 200;
+    color: transparent;
+    font-family: monument;
+    -webkit-text-stroke-color:#fff ;
+    -webkit-text-stroke-width: 2px ;
+}
+#nav{
+    position: absolute;
+    display: flex;
+    width: 450px;
+    top: 2%;
+    left: 8%;
+    align-items: center;
+    justify-content: space-between;
+}
+#nav h5{
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    right: 40%;
+
+}
+#nav img{
+    height: 40px;
+    border-radius: 50px;
+   
+}
+
